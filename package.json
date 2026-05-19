@@ -1,0 +1,36 @@
+{
+  "name": "openclaw-skill-quality-scanner",
+  "version": "1.0.0",
+  "description": "OpenClaw Skill Quality Scanner - 自动扫描和评估 OpenClaw Agent Skills 质量",
+  "main": "index.js",
+  "bin": {
+    "openclaw-skill-scan": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "dev": "node index.js . --verbose",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "openclaw",
+    "agent",
+    "skills",
+    "quality",
+    "scanner",
+    "ai",
+    "assessment"
+  ],
+  "author": "miaoquai <contact@miaoquai.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miaoquai/openclaw-skill-quality-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miaoquai/openclaw-skill-quality-scanner/issues"
+  },
+  "homepage": "https://github.com/miaoquai/openclaw-skill-quality-scanner#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
